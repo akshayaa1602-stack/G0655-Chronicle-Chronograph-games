@@ -4,11 +4,42 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>G0655 Chronicle Chronograph</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@500;700&family=IM+Fell+English:ital@0;1&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="game-container">
-    <canvas id="gameCanvas" width="960" height="540"></canvas>
+  <main class="manuscript-stage">
+    <section class="manuscript-folio" aria-label="G0655 Chronicle Chronograph">
+      <!-- Decorative illuminated corner flourishes -->
+      <span class="corner-ornament corner-tl" aria-hidden="true"></span>
+      <span class="corner-ornament corner-tr" aria-hidden="true"></span>
+      <span class="corner-ornament corner-bl" aria-hidden="true"></span>
+      <span class="corner-ornament corner-br" aria-hidden="true"></span>
+
+      <header class="folio-header">
+        <div class="folio-seal" aria-hidden="true">✦</div>
+        <div class="folio-title-group">
+          <p class="folio-subtitle">Codex Temporis · Anno Domini</p>
+          <h1 class="folio-title"><span class="drop-cap">G</span>0655 Chronicle Chronograph</h1>
+        </div>
+        <div class="chronograph-badge" id="chronoReadout">HORA 00:00</div>
+      </header>
+
+      <div class="canvas-frame">
+        <canvas id="gameCanvas" width="960" height="540"></canvas>
+      </div>
+
+      <footer class="folio-footer">
+        <span class="footer-note">Folio I · Mechanica Astrolabii</span>
+        <span class="footer-divider" aria-hidden="true">❖</span>
+        <span class="footer-note">Tempus Fugit · Aeternum</span>
+      </footer>
+    </section>
   </main>
   <script src="game.js"></script>
 </body>
